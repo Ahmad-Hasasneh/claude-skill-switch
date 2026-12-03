@@ -1,0 +1,10 @@
+{
+  "name": "skill-switch",
+  "version": "1.0.0",
+  "description": "Turns rarely-used Claude Code plugin packs on only in the projects that need them, to save context tokens in every chat",
+  "author": { "name": "Ahmad Hasasneh" },
+  "homepage": "https://github.com/Ahmad-Hasasneh/claude-skill-switch",
+  "repository": "https://github.com/Ahmad-Hasasneh/claude-skill-switch",
+  "license": "MIT",
+  "keywords": ["plugins", "skills", "context", "tokens", "vscode"]
+}

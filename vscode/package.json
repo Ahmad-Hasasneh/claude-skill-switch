@@ -1,0 +1,46 @@
+{
+  "name": "skill-packs",
+  "displayName": "Skill Packs for Claude Code",
+  "description": "Turn Claude Code plugin packs on or off for this project, and see how many tokens each one costs.",
+  "version": "1.0.0",
+  "publisher": "ahmad-hasasneh",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Ahmad-Hasasneh/claude-skill-switch.git" },
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        { "id": "skillPacks", "title": "Skill Packs", "icon": "media/icon.svg" }
+      ]
+    },
+    "views": {
+      "skillPacks": [{ "id": "skillPacks.list", "name": "Switches", "type": "webview" }]
+    },
+    "commands": [
+      { "command": "skillPacks.refresh", "title": "Refresh", "icon": "$(refresh)" }
+    ],
+    "menus": {
+      "view/title": [
+        { "command": "skillPacks.refresh", "when": "view == skillPacks.list", "group": "navigation" }
+      ]
+    },
+    "configuration": {
+      "title": "Skill Packs",
+      "properties": {
+        "skillPacks.pythonPath": {
+          "type": "string",
+          "default": "",
+          "description": "Python 3 to run the script with. Empty tries python3, then python, then py."
+        },
+        "skillPacks.scriptPath": {
+          "type": "string",
+          "default": "",
+          "description": "Full path of switch.py. Empty uses the skill-switch plugin installed in Claude Code."
+        }
+      }
+    }
+  }
+}

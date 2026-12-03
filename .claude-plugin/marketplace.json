@@ -1,0 +1,12 @@
+{
+  "name": "claude-skill-switch",
+  "owner": { "name": "Ahmad Hasasneh" },
+  "metadata": { "description": "Skill Switch for Claude Code: plugin packs on only where a project needs them" },
+  "plugins": [
+    {
+      "name": "skill-switch",
+      "source": "./",
+      "description": "Turns rarely-used Claude Code plugin packs on only in the projects that need them, to save context tokens in every chat"
+    }
+  ]
+}
