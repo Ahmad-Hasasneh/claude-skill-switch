@@ -3,12 +3,10 @@ on: [push, pull_request]
 jobs:
   test:
     strategy:
+      fail-fast: false  # one failing system must not hide the others' results
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
-        python: ["3.8", "3.13"]
-        exclude:
-          - os: macos-latest
-            python: "3.8"
+        python: ["3.10", "3.13"]  # oldest and newest supported
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

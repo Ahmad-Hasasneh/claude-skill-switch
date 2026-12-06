@@ -11,7 +11,7 @@ Every plugin pack you install adds its list of skills to every chat, even in pro
 ## Requirements
 
 - Claude Code with plugins.
-- Python 3.8 or newer (only the standard library is used) and git.
+- Python 3.10 or newer (only the standard library is used) and git.
 - For the sidebar: VS Code 1.85 or newer, or an editor built on it.
 
 ## Install
